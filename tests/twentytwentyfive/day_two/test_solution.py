@@ -14,7 +14,7 @@ def test_part_one(sample: bool, expected: int) -> None:
 
 @pytest.mark.parametrize('sample, expected', [
     (True, 4174379265),
-    (False, -1)
+    (False, 28915664389)
 ])
 def test_part_two(sample: bool, expected: int) -> None:
     assert part_two(sample) == expected
