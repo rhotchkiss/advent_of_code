@@ -1,10 +1,10 @@
 import pytest
 from pathlib import Path
-from aoc.twentytwentyfive.day_one.solution import part_one, part_two
+from aoc.twentytwentyfive.day_two.solution import part_one, part_two
 
 @pytest.mark.parametrize('sample, expected', [
-    (True, 3),
-    (False, 1154)
+    (True, 1227775554),
+    (False, 21898734247)
 ])
 def test_part_one(sample: bool, expected: int) -> None:
     assert part_one(sample) == expected
@@ -13,8 +13,8 @@ def test_part_one(sample: bool, expected: int) -> None:
 #8242 => too high
 
 @pytest.mark.parametrize('sample, expected', [
-    (True, 6),
-    (False, 6819)
+    (True, 4174379265),
+    (False, -1)
 ])
 def test_part_two(sample: bool, expected: int) -> None:
     assert part_two(sample) == expected
