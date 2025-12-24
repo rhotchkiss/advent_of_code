@@ -1,6 +1,6 @@
 import pytest
 from pathlib import Path
-from aoc.twentytwentyfive.day_two.solution import part_one, part_two
+from aoc.twentytwentyfive.day_one.solution import part_one, part_two
 
 @pytest.mark.parametrize('sample, expected', [
     (True, 3),
